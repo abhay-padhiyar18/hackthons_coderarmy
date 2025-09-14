@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day 01 | Intro Of Web Dev</title>
+</head>
+
+<body>
+
+  <nav>
+    <a href="index.html">Home</a> |
+    <a href="day01.html">Day 01</a> |
+    <a href="day02.html">Day 02</a> |
+    <a href="day03.html">Day 03</a> |
+    <a href="day04.html">Day 04</a> |
+    <a href="day05.html">Day 05</a> |
+    <a href="learning.html">Learning</a>
+  </nav>
+  <hr>
+
+  <h1>Day 01 - Introduction Of Web Devlopment</h1>
+
+  <h2>Internet Basics</h2>
+  <ul>
+    <li>First computers shared data with direct cable link</li>
+    <li>Many computers → need switch for local network</li>
+    <li>To connect networks → routers → Internet = network of networks</li>
+    <li>Every device needs unique ID → IP Address</li>
+    <li>For reliability → data broken into packets (TCP/IP)</li>
+  </ul>
+
+  <h2>Packets</h2>
+  <p>Big data → divided into small packets → each has source, destination, number. Packets may travel different routes,
+    later re-assembled. If lost, re-send.</p>
+
+  <h2>IP Address</h2>
+  <ul>
+    <li>IPv4 → 32-bit (4 numbers 0–255)</li>
+    <li>Problem: limited ~4.3 billion → so IPv6 created (128-bit)</li>
+    <li>Public IP → from ISP, unique on internet</li>
+    <li>Private IP → only inside local network (192.168.x.x etc.)</li>
+  </ul>
+  <img src="https://www.fortinet.com/content/dam/fortinet/images/cyberglossary/ip-address-types.jpeg" width="500px"
+    height="320px" alt="ip-adrees">
+
+  <h2>MAC Address</h2>
+  <ul>
+    <li>Hardware ID of network card, 48-bit</li>
+    <li>Format: 3C:22:FB:A3:B4:C5 or 3c22.fba3.b4c5</li>
+    <li>Find on Windows → cmd → ipconfig /all</li>
+    <li>Find on macOS → terminal → ifconfig</li>
+  </ul>
+
+  <h2>Port Numbers</h2>
+  <ul>
+    <li>Port = 0–65535 (used to connect service on device)</li>
+    <li>0–1023 → well known (HTTP 80, HTTPS 443, SSH 22, FTP 21)</li>
+    <li>1024–49151 → registered (MySQL 3306, MongoDB 27017, React dev 3000)</li>
+    <li>49152–65535 → dynamic/temporary for outgoing</li>
+  </ul>
+  <img src="https://media.geeksforgeeks.org/wp-content/uploads/20231203014759/imresizer-1701548045427.jpg" width="500px"
+    height="320px" alt="port_number">
+  <h2>DNS Process (Domain Name System)</h2>
+  <ol>
+    <li>Browser check cache → OS cache → router cache</li>
+    <li>If not found → query recursive DNS resolver (ISP or 8.8.8.8)</li>
+    <li>Recursive checks root server → TLD (.com) → authoritative server</li>
+    <li>Resolver gets answer, gives to browser</li>
+    <li>Finally browser connects to IP (example: port 443 for HTTPS)</li>
+  </ol>
+
+  <img src="https://www.zenarmor.com/docs/assets/images/how-does-dns-work-05b05a630a5eb3179da3007df590e80f.png"
+    width="500px" height="320px" alt="dns">
+  <hr />
+
+
+</body>
+
+</html>
