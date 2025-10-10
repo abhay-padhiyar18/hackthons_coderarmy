@@ -7,8 +7,7 @@ A clean and responsive **HTML + CSS** website designed to make learning to code 
 
 ## 🌐 Live Demo
 
-🔗 [View Website](https://your-github-username.github.io/coderstrike/)  
-_(Replace this link with your actual GitHub Pages URL)_
+🔗 [View Website](https://coderstrike-hackathon.netlify.app/)
 
 ---
 
@@ -47,7 +46,7 @@ Strike-Learn-Coding/
 This project was created as a frontend design practice to strengthen HTML & CSS fundamentals and UI/UX design skills.
 It focuses on creating a beautiful and smooth user experience for beginners learning to code.
 
-“Good design is not just about how it looks — it's about how it works.”💡    
+“Good design is not just about how it looks — it's about how it works.”💡  
 — CoderStrike Team
 
 👨‍💻 Author
