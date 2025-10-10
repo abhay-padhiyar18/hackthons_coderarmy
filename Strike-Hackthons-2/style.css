@@ -1,10 +1,9 @@
-/* ===== CSS RESET & GLOBAL VARIABLES ===== */
+/* CSS Reset */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
-
 :root {
   /* Color Palette */
   --primary: #6366f1;
@@ -23,6 +22,7 @@
   --gradient-primary: linear-gradient(135deg, #e0b834, #e44114);
   --gradient-secondary: linear-gradient(135deg, #10b981, #06b6d4);
   --gradient-dark: linear-gradient(135deg, #0f0f23, #1e1b4b);
+  --gradient: linear-gradient(90deg, #6366f1, #10b981);
 
   /* Shadows */
   --shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
@@ -33,7 +33,7 @@
   --transition-slow: all 0.5s ease;
 }
 
-/* ===== BASE STYLES ===== */
+/* Base Style */
 html {
   scroll-behavior: smooth;
 }
@@ -52,7 +52,7 @@ body {
   padding: 0 20px;
 }
 
-/* ===== TYPOGRAPHY ===== */
+/* Typography */
 h1,
 h2,
 h3,
@@ -103,7 +103,7 @@ p {
   margin-bottom: 1.5rem;
 }
 
-/* ===== HEADER & NAVIGATION ===== */
+/* Header & Navigation */
 header {
   position: fixed;
   top: 0;
@@ -182,7 +182,7 @@ header {
   width: 100%;
 }
 
-/* CTA Buttons */
+/* Navbar -CTA Buttons */
 .cta-buttons {
   display: flex;
   align-items: center;
@@ -219,8 +219,7 @@ header {
   transform: translateY(-2px);
   box-shadow: var(--shadow);
 }
-
-/* ===== HERO SECTION ===== */
+/* Hero Section */
 .hero {
   display: flex;
   align-items: center;
@@ -232,7 +231,6 @@ header {
   position: relative;
   overflow: hidden;
 }
-
 .hero::before {
   content: "";
   position: absolute;
@@ -247,23 +245,19 @@ header {
   );
   z-index: -2;
 }
-
 .hero-content {
   flex: 1;
   max-width: 600px;
   animation: fadeInLeft 1s ease-out;
 }
-
 .hero-content p {
   font-size: 1.2rem;
   margin-bottom: 2rem;
 }
-
 .hero-buttons {
   display: flex;
   gap: 1rem;
 }
-
 .first-btn,
 .sec-btn {
   padding: 1rem 2rem;
@@ -294,6 +288,24 @@ header {
 .sec-btn:hover {
   background: rgba(255, 255, 255, 0.05);
   transform: translateY(-3px);
+}
+/* Typing Container */
+.typing-container {
+  color: var(--gradient);
+  border-right: 4px solid #6366f1;
+  white-space: nowrap;
+  overflow: hidden;
+  width: 50;
+  animation: typing 7s steps(40, end) 1s infinite alternate,
+    blink 0.7s step-end infinite;
+}
+.typing-text {
+  font-size: 3rem;
+  font-weight: 800;
+  background: var(--gradient);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 /* Hero Image with Floating Card */
@@ -392,7 +404,7 @@ header {
   color: #ce9178;
 }
 
-/* ===== FEATURES SECTION ===== */
+/* Feature Section */
 .features {
   padding: 6rem 0;
   background: var(--gradient-dark);
@@ -455,7 +467,7 @@ header {
   color: var(--text-primary);
 }
 
-/* ===== COURSES SECTION ===== */
+/* Courses Section */
 .courses {
   padding: 80px 0;
   background: linear-gradient(145deg, #0f0f23 0%, #1a1a2e 100%);
@@ -565,7 +577,7 @@ header {
   transform: scale(1.05);
 }
 
-/* ===== MENTORS SECTION ===== */
+/* Mentor Section */
 .simple-mentors {
   padding: 6rem 0;
   background: var(--gradient-dark);
@@ -679,7 +691,7 @@ header {
   transform: translateY(-2px);
 }
 
-/* ===== STATS SECTION ===== */
+/* Stats Saction */
 .stats {
   padding: 6rem 0;
   background: linear-gradient(145deg, rgb(15, 15, 35) 0%, rgb(26, 26, 46) 100%);
@@ -726,7 +738,7 @@ header {
   opacity: 0.9;
 }
 
-/* ===== TESTIMONIALS SECTION ===== */
+/* Testimonials Section  */
 .testimonials {
   padding: 6rem 0;
 }
@@ -776,8 +788,8 @@ header {
 }
 
 .author-avatar img {
-  width: 80px;
-  height: 80px;
+  width: 75px;
+  height: 75px;
   border-radius: 50%;
   background: var(--gradient-primary);
   display: flex;
@@ -796,7 +808,7 @@ header {
   font-size: 0.9rem;
 }
 
-/* ===== CTA SECTION ===== */
+/* CTA Section */
 .cta-section {
   padding: 6rem 0;
   background: var(--gradient-dark);
@@ -833,7 +845,7 @@ header {
   box-shadow: var(--shadow);
 }
 
-/* ===== CONTACT SECTION ===== */
+/* Contact Section */
 .contact-section {
   padding: 4rem 0;
   background: var(--dark-card);
@@ -912,7 +924,7 @@ header {
   box-shadow: var(--shadow);
 }
 
-/* ===== FOOTER ===== */
+/* Footer Section */
 .footer {
   background: #0a0a1a;
   border-top: 1px solid var(--border-color);
@@ -1018,7 +1030,7 @@ header {
   padding: 0.8rem;
 }
 
-/* ===== MOBILE NAVIGATION ===== */
+/* Mobile Navigation */
 .menu-toggle {
   display: none;
 }
@@ -1035,7 +1047,7 @@ header {
   border-radius: 8px;
 }
 
-/* ===== ANIMATIONS ===== */
+/* Animation Effects */
 @keyframes fadeInUp {
   from {
     opacity: 0;
@@ -1091,7 +1103,29 @@ header {
   }
 }
 
+/* Animation of Typing Container */
+@keyframes typing {
+  0% {
+    width: 0;
+  }
+
+  50% {
+    width: 100%;
+  }
+
+  100% {
+    width: 0;
+  }
+}
+
+@keyframes blink {
+  50% {
+    border-color: transparent;
+  }
+}
+
 /* ===== RESPONSIVE DESIGN ===== */
+/* Tablet View */
 @media (max-width: 1024px) {
   .hero {
     flex-direction: column;
@@ -1112,6 +1146,7 @@ header {
   }
 }
 
+/* Mobile-first */
 @media (max-width: 768px) {
   /* Mobile Navigation */
   .menu-icon {
@@ -1123,7 +1158,7 @@ header {
     top: 70px;
     right: 20px;
     width: 220px;
-    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    background: linear-gradient(135deg, var(--dark-card), var(--secondary));
     flex-direction: column;
     align-items: center;
     gap: 10px;
